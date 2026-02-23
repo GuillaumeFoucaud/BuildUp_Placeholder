@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BuildUp Credit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@900&family=Space+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
@@ -12,93 +15,97 @@
     }
 
     body {
-      font-family: 'Georgia', serif;
-      background-color: #0d1f3c;
-      color: #f5f0e8;
+      font-family: 'DM Sans', sans-serif;
+      background-color: #111111;
+      color: #FFFFFF;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
     }
 
+    /* Lime nav bar — brand's opening statement */
     header {
-      padding: 32px 48px;
+      background-color: #C8FF00;
+      padding: 18px 48px;
+      display: flex;
+      align-items: center;
     }
 
     .logo {
-      font-family: 'Georgia', serif;
-      font-size: 1.1rem;
-      font-weight: 400;
-      letter-spacing: 0.04em;
-      color: #f5f0e8;
-      text-decoration: none;
+      font-family: 'Unbounded', sans-serif;
+      font-weight: 900;
+      font-size: 0.95rem;
+      color: #111111;
+      letter-spacing: -0.02em;
     }
 
     main {
       flex: 1;
       display: flex;
-      align-items: center;
-      padding: 48px 48px 64px;
-    }
-
-    .content {
-      max-width: 720px;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 48px 72px;
     }
 
     .headline {
-      font-size: clamp(1.35rem, 3vw, 1.75rem);
-      font-weight: 700;
-      line-height: 1.45;
-      color: #f5f0e8;
-      margin-bottom: 28px;
+      font-family: 'Unbounded', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.75rem, 4.5vw, 3.25rem);
+      line-height: 1.1;
+      color: #FFFFFF;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+      margin-bottom: 40px;
     }
 
-    .tagline {
-      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+    .body-copy {
+      font-family: 'DM Sans', sans-serif;
+      font-size: clamp(1rem, 2vw, 1.2rem);
       font-weight: 400;
-      line-height: 1.55;
-      color: #c8bfb0;
-      margin-bottom: 48px;
+      line-height: 1.6;
+      color: #FFFFFF;
+      max-width: 480px;
+      margin-bottom: 56px;
     }
 
-    .available {
+    .cta {
       display: inline-block;
+      font-family: 'Unbounded', sans-serif;
+      font-weight: 900;
       font-size: 0.8rem;
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #0d1f3c;
-      background-color: #e8c97a;
-      padding: 8px 18px;
-      border-radius: 2px;
-      margin-bottom: 64px;
+      color: #111111;
+      background-color: #C8FF00;
+      padding: 14px 28px;
+      letter-spacing: -0.01em;
+      margin-bottom: 80px;
     }
 
     .contact {
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      font-size: 0.8rem;
-      color: #7a8ea8;
-      letter-spacing: 0.02em;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: #888888;
+      letter-spacing: 0.01em;
     }
 
     .contact a {
-      color: #a8bfd4;
+      color: #888888;
       text-decoration: none;
-      border-bottom: 1px solid rgba(168, 191, 212, 0.3);
-      transition: border-color 0.2s;
+      border-bottom: 1px solid rgba(136, 136, 136, 0.35);
+      transition: color 0.15s, border-color 0.15s;
     }
 
     .contact a:hover {
-      border-color: #a8bfd4;
+      color: #FFFFFF;
+      border-color: #FFFFFF;
     }
 
     @media (max-width: 600px) {
       header {
-        padding: 24px 28px;
+        padding: 16px 24px;
       }
 
       main {
-        padding: 32px 28px 48px;
+        padding: 56px 24px 56px;
       }
     }
   </style>
@@ -110,23 +117,21 @@
   </header>
 
   <main>
-    <div class="content">
 
-      <p class="headline">
-        In the UK, 1 adult in 4 has low financial resilience and the subprime credit market is broken.
-      </p>
+    <h1 class="headline">
+      15 million adults in the UK have low financial resilience.
+    </h1>
 
-      <p class="tagline">
-        BuildUp Credit solves it &mdash; driving impact at scale.
-      </p>
+    <p class="body-copy">
+      BuildUp Credit solves that. Creating impact at scale.
+    </p>
 
-      <div class="available">Available soon</div>
+    <div class="cta">Available soon.</div>
 
-      <p class="contact">
-        Get in touch: <a href="mailto:hello@buildupcredit.co.uk">hello@buildupcredit.co.uk</a>
-      </p>
+    <p class="contact">
+      Get in touch: <a href="mailto:hello@buildupcredit.co.uk">hello@buildupcredit.co.uk</a>
+    </p>
 
-    </div>
   </main>
 
 </body>
