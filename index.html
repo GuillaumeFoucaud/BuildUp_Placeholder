@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BuildUp Credit</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #0d1f3c;
+      color: #f5f0e8;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 32px 48px;
+    }
+
+    .logo {
+      font-family: 'Georgia', serif;
+      font-size: 1.1rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: #f5f0e8;
+      text-decoration: none;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 48px 48px 64px;
+    }
+
+    .content {
+      max-width: 720px;
+    }
+
+    .headline {
+      font-size: clamp(1.35rem, 3vw, 1.75rem);
+      font-weight: 700;
+      line-height: 1.45;
+      color: #f5f0e8;
+      margin-bottom: 28px;
+    }
+
+    .tagline {
+      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+      font-weight: 400;
+      line-height: 1.55;
+      color: #c8bfb0;
+      margin-bottom: 48px;
+    }
+
+    .available {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #0d1f3c;
+      background-color: #e8c97a;
+      padding: 8px 18px;
+      border-radius: 2px;
+      margin-bottom: 64px;
+    }
+
+    .contact {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.8rem;
+      color: #7a8ea8;
+      letter-spacing: 0.02em;
+    }
+
+    .contact a {
+      color: #a8bfd4;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(168, 191, 212, 0.3);
+      transition: border-color 0.2s;
+    }
+
+    .contact a:hover {
+      border-color: #a8bfd4;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 24px 28px;
+      }
+
+      main {
+        padding: 32px 28px 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="logo">BuildUp Credit</span>
+  </header>
+
+  <main>
+    <div class="content">
+
+      <p class="headline">
+        In the UK, 1 adult in 4 has low financial resilience and the subprime credit market is broken.
+      </p>
+
+      <p class="tagline">
+        BuildUp Credit solves it &mdash; driving impact at scale.
+      </p>
+
+      <div class="available">Available soon</div>
+
+      <p class="contact">
+        Get in touch: <a href="mailto:hello@buildupcredit.co.uk">hello@buildupcredit.co.uk</a>
+      </p>
+
+    </div>
+  </main>
+
+</body>
+</html>
